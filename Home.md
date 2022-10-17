@@ -10,7 +10,7 @@ The STM32STM32CubeIDE v1.5.1.
 
 I unpacked the zip file from the publisher on: https://github.com/PacktPublishing/Hands-On-RTOS-with-Microcontrollers.
 The book tells you to unzip to: c:\projects\packBookRTOS
-But the screenshot shows you: c:\projects\pack**t**tBookRTOS which is what I used. (Right-click and refresh the project.)
+But the screenshot shows you: c:\projects\pack**t**BookRTOS which is what I used. (Right-click and refresh the project.)
 
 Also, the name inside the Chapter5_6\.project file read Chapters5_6.
 So I also renamed project Chapters5_6 to Chapter5_6 since that was shown in the screenshot. (Right-click and refresh the project.)
