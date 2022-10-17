@@ -15,6 +15,13 @@ But the screenshot shows you: c:\projects\pack**t**BookRTOS which is what I used
 Also, the name inside the Chapter5_6\.project file read Chapters5_6.
 So I also renamed project Chapters5_6 to Chapter5_6 since that was shown in the screenshot. (Right-click and refresh the project.)
 
+When trying to Attaching Ozone to the MCU in chapter 6, problems occured again.
+I've found a website https://jimyuill.com/embedded-systems/study-guide-freertos-book/ that does also is follwoing the book and reporting corrections (and it looks nicer thatn this).
+Jim also found errors in the Chapters5_6.jdebug file Chapter 6 "Attaching Ozone to the MCU"and has a new file made for it. He changed a number of things that he explains on his page.
+This file assumes that you're using the original Chapters5_6 project name. I've changed it to Chapter5_6 since I already changed it and did not want to reload the whole project again. 
+'My' version can be downloaded.
+
+
 When opening the freeRTOS_Nucleo767ZI.ioc in project Chapter5_6 I got the error:
     Invalid Input: Must be project's active .ioc file.
     Project's 'Chapter5_6' active one is 'Chapter5_6.ioc' file
