@@ -23,7 +23,7 @@ I made a copy of the freeRTOS_Nucleo767ZI.ioc and renamed it: Chapter5_6.ioc
 There is a small exclamation mark on the Chapter5_6 project, but that is due to some potential USART1 pin conflict (look at Pinout & Configuration --> Connectivity click on f.i. CAN1 and hoover over USART1)
 ![001- project overview](https://user-images.githubusercontent.com/9851541/196185895-2c38f010-3933-4080-9160-9cf29364fc51.jpg)
 
-You can download a new Hands-On-RTOS-with-Microcontrollers-master.zip file with the correction as I work through the book.
+You can download a new packtBookRTOS-YYY-MM-DD.zip file with the correction as I work through the book.
 
 From the book, page 119
 I've tried to compile the first project from the book (Chapter5_6 with the (now latest) version 1.10.1 of STM32CubeIDE but got two warnings:
